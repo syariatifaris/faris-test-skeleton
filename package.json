@@ -1,0 +1,15 @@
+{
+  "name": "faris-tests-skeleton",
+  "version": "1.0.0",
+  "description": "E2E test scaffold with Puppeteer - config, helpers, and sample tests",
+  "main": "test_sample.js",
+  "scripts": {
+    "test": "node test_sample.js",
+    "test:sample": "node test_sample.js"
+  },
+  "keywords": ["e2e", "puppeteer", "testing"],
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
